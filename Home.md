@@ -30,12 +30,12 @@ For these reasons G2P Connect is **flexible** to enable DPG projects, Proprietar
 
 Below interface codes help to easily identity functional areas for implementation partners
 
-| Interface Code | Description | 
-| -------------  | ----------- |
-| [[AUTH & AUTHZ \| Auth & AuthZ]] | Guidelines on Authentication & Authorisation | 
-| [[DISB \| Disbursement]] | APIs to initiate disbursement, check disbursement status, etc., |
-| [[FAMAP \| Financial Address Mapper]] | APIs to link, unlink, resolve, check status, etc., of ID to Financial Address (FA) mapping | 
-| [[ID \| Identity]] | APIs to foundational identity authentication & eKYC services | 
-| [[SM \| Scheme Management]] | APIs to manage schemes - define, eligibility rules, disbursement rules, sponsor accounts linking, etc., | 
-| [[BM \| Beneficiary Management]] | APIs to manage Beneficiaries - enrol, check eligibility, digital credentialing, etc., |
-| [[DC \| Digital Credentialing]] | APIs to issue, manage digital verifiable credentials to eligible beneficiaries | 
+| Interface | Interface Code | Description | 
+| --------- | -------------- | ----------- |
+| [[Authorization \| Authorization]] | AuthZ | Guidelines on Authentication & Authorisation | 
+| [[Disbursement \| Disbursement]] | DISB | Initiate disbursement, check disbursement status, etc., |
+| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | Link, unlink, resolve, status, etc., | 
+| [[Identity \| Identity]] | ID | APIs to foundational identity authentication & eKYC services | 
+| [[Scheme Management \| Scheme Management]] | SM | APIs to manage schemes - define, eligibility/disbursement rules, sponsor a/c linking, etc., | 
+| [[Beneficiary Management \| Beneficiary Management]] | BM | APIs to manage Beneficiaries - enrol, check eligibility, digital credentialing, etc., |
+| [[Digital Credentialing \| Digital Credentialing ]] | DC | APIs to issue, manage digital verifiable credentials to eligible beneficiaries | 
