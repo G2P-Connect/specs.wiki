@@ -54,4 +54,4 @@ All communication using G2P Connect specifications have following structure
 2. Trusted sender and receiver systems on a network should create pub/sub end points.
 
 
-#### Acknowledgments
+### Acknowledgments
