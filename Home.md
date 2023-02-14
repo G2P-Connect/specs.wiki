@@ -50,7 +50,7 @@ All communication using G2P Connect specifications have following structure
 3. File exchange may happen using HTTPS or sFTP or storage devices like memory sticks.
 
 ### Event based processing 
-1. G2P Connect JSON request/response entities shall work as events over messaging infrastructure.
+1. G2P Connect JSON based request/response entities shall work as events over messaging infrastructure.
 2. Trusted sender and receiver systems on a network should create pub/sub end points.
 
 
