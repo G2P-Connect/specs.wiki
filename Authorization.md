@@ -1,4 +1,3 @@
-## Authentication & Authorization
 
 ### Reference links:
 1. API specification [link](g2p-authz.yaml)
