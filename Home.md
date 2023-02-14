@@ -1,5 +1,3 @@
-## G2P Connect - Integration Specifications
-
 ### G2P Connect Interfaces 
 
 Below interface codes help to easily identity functional areas for implementation partners
