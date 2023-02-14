@@ -1,8 +1,23 @@
 ## G2P Connect - Integration Specifications
 
-### 1. Overview
+### G2P Connect Interfaces 
 
-G2P Connect Integration Specifications open source effort goal is to standardise the key integrations across functional categories defined in G2P Connect Technology Architecture Blueprint. 
+Below interface codes help to easily identity functional areas for implementation partners
+
+| Interface | Interface Code | Version | Release Date | Description | 
+| --------- | -------------- | ------- | ------------ | ----------- |
+| [[Authorization \| Authorization]] | AuthZ | 0.1.0 | Draft | Guidelines on Authentication & Authorisation | 
+| [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | Initiate disbursement, check disbursement status, etc., |
+| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | Link, unlink, resolve, status, etc., | 
+| [[Identity \| Identity]] | ID | 0.1.0 | Draft | APIs to foundational identity authentication & eKYC services | 
+| [[Scheme Management \| Scheme Management]] | SM | 0.1.0 | Draft | APIs to manage schemes - define, eligibility/disbursement rules, sponsor a/c linking, etc., | 
+| [[Beneficiary Management \| Beneficiary Management]] | BM | 0.1.0 | Draft | APIs to manage Beneficiaries - enrol, check eligibility, digital credentialing, etc., |
+| [[Digital Credentialing \| Digital Credentialing ]] | DC | 0.1.0 | Draft | APIs to issue, manage digital verifiable credentials to eligible beneficiaries | 
+
+
+### Overview
+
+G2P Connect Integration Specifications open source effort to standardise the key integrations across functional categories defined in G2P Connect Technology Architecture Blueprint. 
 
 G2P Connect Integration Specification assumes interaction between DPG projects, Proprietary/Existing systems may vary due to underlying landscape across countries. For e.g., <br>
 
@@ -11,31 +26,32 @@ G2P Connect Integration Specification assumes interaction between DPG projects, 
 
 For these reasons G2P Connect is **flexible** to enable DPG projects, Proprietary/Existing systems to **orchestrate** the flows based on various use case scenarios that are specific to country's operating requirements.
 
-### 2. Technical Design Considerations
+### Message Structure
+All communication using G2P Connect specifications have following structure
 
-##### 2.1. Transport layer agnostic
-1. G2P Connect Integration Specification focus primarily on standardising the interfaces for input and output formats that are transport layer agnostic viz. JSON entities over HTTPS, Event based messaging and File transfers using HTTPs or secure FTP. 
-2. Separation of transport layer messaging and functional layer processing using standard header and function specific payloads e.g Disburse, Linking, Resolve, etc.,
+| Field | Description | 
+| ----- | ----------- | 
+| header | common header to track messages between sender & receiver, traceability, encryption/digital signing | 
+| message | message to hold transaction request/response entities | 
 
-##### 2.2 Secure
-4. signature element ensures messages are non-repudiable.
+### Transport Protocol
+1. G2P Connect Integration Specification is designed to the transport layer agnostic viz. JSON entities over HTTPS, event based messaging or file transfers.
+2. header field helps in reliable exchange at transport layer between sender and receiver. 
 
-##### 2.3 File based processing 
-5. JSON format based payload is recommended for file based exchange. JSON format enables hierarchal and self describing entity structures.
-6. If country wants CSV or similar formats, it is recommended to flatten the JSON structure.
-7. first line to signature, second line message header and 3rd line onwards to hold the message payload.
+### Communication Protocol
+1. Most of the interactions are asynchronous calls. Using header field, sender initiates with message_id and receiver acknowledges the status & transaction_id as part of immediate response.
+2. Message exchange happens between sender and receiver systems. During a multi leg transaction, each sender/receiver should independently generate message_id and corresponding transaction_id.
+3. Senders are required to implement callback end points for receiver to POST transaction status/detailed information.
+4. Additionally, receiver systems are required to implement status api's. Sender systems poll to GET transaction status/detailed information.
+
+### File based processing 
+1. For file based exchange it is recommended to use the JSON payloads. JSON format is hierarchal, self describing to help in integrations. 
+2. If a country has use cases to use other formats (e.g. CSV) then it is recommended to use the same JSON definitions by flattening each root entity as a file row. In this scenario, JSON header should be assumed to be part of the first row in CSV file.
+3. File exchange may happen using HTTPS or sFTP or storage devices like memory sticks.
+
+### Event based processing 
+1. G2P Connect JSON request/response entities shall work as events over messaging infrastructure.
+2. Trusted sender and receiver systems on a network should create pub/sub end points.
 
 
-### 3. G2P Connect Interfaces 
-
-Below interface codes help to easily identity functional areas for implementation partners
-
-| Interface | Interface Code | Description | 
-| --------- | -------------- | ----------- |
-| [[Authorization \| Authorization]] | AuthZ | Guidelines on Authentication & Authorisation | 
-| [[Disbursement \| Disbursement]] | DISB | Initiate disbursement, check disbursement status, etc., |
-| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | Link, unlink, resolve, status, etc., | 
-| [[Identity \| Identity]] | ID | APIs to foundational identity authentication & eKYC services | 
-| [[Scheme Management \| Scheme Management]] | SM | APIs to manage schemes - define, eligibility/disbursement rules, sponsor a/c linking, etc., | 
-| [[Beneficiary Management \| Beneficiary Management]] | BM | APIs to manage Beneficiaries - enrol, check eligibility, digital credentialing, etc., |
-| [[Digital Credentialing \| Digital Credentialing ]] | DC | APIs to issue, manage digital verifiable credentials to eligible beneficiaries | 
+#### Acknowledgments
