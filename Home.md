@@ -39,10 +39,9 @@ All communication using G2P Connect specifications have following structure
 2. header field helps in reliable exchange at transport layer between sender and receiver. 
 
 ### Communication Protocol
-1. Most of the interactions are asynchronous calls. Using header field, sender initiates with message_id and receiver acknowledges the status & transaction_id as part of immediate response.
-2. Message exchange happens between sender and receiver systems. During a multi leg transaction, each sender/receiver should independently generate message_id and corresponding transaction_id.
-3. Senders are required to implement callback end points for receiver to POST transaction status/detailed information.
-4. Additionally, receiver systems are required to implement status api's. Sender systems poll to GET transaction status/detailed information.
+1. Most of the interactions are asynchronous calls between sender/receiver platforms. Using header field, sender initiates with message_id and receiver acknowledges with status & transaction_id as immediate response.
+2. Senders are required to implement callback end points for receiver to POST transaction status/detailed information.
+3. Additionally, receiver systems are required to implement status api's. Sender systems poll to GET transaction status/detailed information. 
 
 ### File based processing 
 1. For file based exchange it is recommended to use the JSON payloads. JSON format is hierarchal, self describing to help in integrations. 
