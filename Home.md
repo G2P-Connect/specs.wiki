@@ -50,5 +50,8 @@ All communication using G2P Connect specifications have following structure
 1. G2P Connect JSON based request/response entities shall work as events over messaging infrastructure.
 2. Trusted sender and receiver systems on a network should create pub/sub end points.
 
+### Data Formats
+1. All dates and timestamps are represented in RFC3339 format including timezone e.g., 2022-12-04T18:01:07+05:30
+2. All currency codes represented in ISO 4217 format
 
 ### Acknowledgments
