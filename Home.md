@@ -4,13 +4,13 @@ Below interface codes help to easily identity functional areas for implementatio
 
 | Interface | Interface Code | Version | Release Date | Description | 
 | --------- | -------------- | ------- | ------------ | ----------- |
-| [[Authorization \| Authorization]] | AuthZ | 0.1.0 | Draft | Guidelines on Authentication & Authorisation | 
-| [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | Initiate disbursement, check disbursement status, etc., |
-| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | Link, unlink, resolve, status, etc., | 
-| [[Identity \| Identity]] | ID | 0.1.0 | Draft | APIs to foundational identity authentication & eKYC services | 
-| [[Scheme Management \| Scheme Management]] | SM | 0.1.0 | Draft | APIs to manage schemes - define, eligibility/disbursement rules, sponsor a/c linking, etc., | 
-| [[Beneficiary Management \| Beneficiary Management]] | BM | 0.1.0 | Draft | APIs to manage Beneficiaries - enrol, check eligibility, digital credentialing, etc., |
-| [[Digital Credentialing \| Digital Credentialing ]] | DC | 0.1.0 | Draft | APIs to issue, manage digital verifiable credentials to eligible beneficiaries | 
+| [[Authorization \| Authorization]] | AuthZ | 0.1.0 | Draft | Guidelines on Authorization | 
+| [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | APIs to manage and check disbursement instructions |
+| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | APIs to manage ID to financial address maps | 
+| [[Identity \| Identity]] | ID | 0.1.0 | Draft | APIs to access authentication & eKYC services | 
+| [[Scheme Management \| Scheme Management]] | SM | 0.1.0 | Draft | APIs to manage schemes management | 
+| [[Beneficiary Management \| Beneficiary Management]] | BM | 0.1.0 | Draft | APIs to manage beneficiaries |
+| [[Digital Credentialing \| Digital Credentialing ]] | DC | 0.1.0 | Draft | APIs to issue, manage digital verifiable credentials | 
 
 
 ### Overview
