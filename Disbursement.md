@@ -1,6 +1,13 @@
-1. API specification [link](../blob/draft/api/g2p-payments.yaml)
-2. Discussion [thread](https://github.com/G2P-Connect/.github/discussions) 
+### Reference Links
+1. API open api .yaml [specification link](../blob/draft/api/disburse/build/g2p-disburse.yaml)
+2. Disbursement feature relate [discussion thread](https://github.com/G2P-Connect/.github/discussions) 
 
+### Overview
+1. G2P Connect payment disbursement APIs intent is to enable standrdisation between social protection and payment processing/rails systems integration
+2. Disburse and DisburseStatue are core entities to enable generation of payment instruction and reconcile processing status 
+
+
+### Interface List
 
 | Interface ID | End Point | Description | 
 | ------------ | --------- | ----------- |
