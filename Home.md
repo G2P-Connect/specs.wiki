@@ -4,7 +4,7 @@ Below interface codes help to easily identity functional areas for implementatio
 
 | Interface | Interface Code | Version | Release Date | Description | 
 | --------- | -------------- | ------- | ------------ | ----------- |
-| [[Authorization \| Authorization]] | AuthZ | 0.1.0 | OAuth2 compliant authorization token to connect | 
+| [[Authorization \| Authorization]] | AuthZ | 0.1.0 |Draft | Authorization APIs to get required oauth2 compliant authz token to connect | 
 | [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | Payment disbursements |
 | [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | Manage ID to financial address maps | 
 | [[Identity \| Identity]] | ID | 0.1.0 | Draft | APIs to access authentication & eKYC services | 
