@@ -2,7 +2,7 @@
 
 Below interface codes help to easily identity functional areas for implementation partners
 
-| Interface | Interface Code | Version | Release Date | Description | 
+| Interface | Code | Version | Release Date | Description | 
 | --------- | -------------- | ------- | ------------ | ----------- |
 | [[Authorization \| Authorization]] | AuthZ | 0.1.0 |Draft | Authorization APIs to get required oauth2 compliant authz token to connect | 
 | [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | Payment disbursements |
