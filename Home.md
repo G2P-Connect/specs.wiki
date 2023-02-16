@@ -4,13 +4,13 @@ Below interface codes help to easily identity functional areas for implementatio
 
 | Interface | Interface Code | Version | Release Date | Description | 
 | --------- | -------------- | ------- | ------------ | ----------- |
-| [[Authorization \| Authorization]] | AuthZ | 0.1.0 | Draft | Guidelines on Authorization | 
-| [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | APIs to manage and check disbursement instructions |
-| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | APIs to manage ID to financial address maps | 
+| [[Authorization \| Authorization]] | AuthZ | 0.1.0 | OAuth2 compliant authorization token to connect | 
+| [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | Payment disbursements |
+| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | Manage ID to financial address maps | 
 | [[Identity \| Identity]] | ID | 0.1.0 | Draft | APIs to access authentication & eKYC services | 
-| [[Scheme Management \| Scheme Management]] | SM | 0.1.0 | Draft | APIs to manage schemes management | 
-| [[Beneficiary Management \| Beneficiary Management]] | BM | 0.1.0 | Draft | APIs to manage beneficiaries |
-| [[Digital Credentialing \| Digital Credentialing ]] | DC | 0.1.0 | Draft | APIs to issue, manage digital verifiable credentials | 
+| [[Scheme Management \| Scheme Management]] | SM | 0.1.0 | Draft | Manage scheme/program | 
+| [[Beneficiary Management \| Beneficiary Management]] | BM | 0.1.0 | Draft | Manage beneficiaries |
+| [[Digital Credentialing \| Digital Credentialing ]] | DC | 0.1.0 | Draft | Issue, manage digital verifiable credentials | 
 
 ### Terminology
 
