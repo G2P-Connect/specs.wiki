@@ -1,5 +1,5 @@
 ### Reference Links
-1. API open api .yaml [specification link](../blob/draft/api/disburse/build/g2p-disburse.yaml)
+1. Disburse swagger [specification link](../blob/draft/api/disburse/build/g2p-disburse.yaml)
 2. Disbursement feature relate [discussion thread](https://github.com/G2P-Connect/.github/discussions) 
 
 ### Overview
