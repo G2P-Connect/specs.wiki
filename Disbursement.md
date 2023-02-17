@@ -11,8 +11,8 @@
 
 | Interface ID | End Point | Description | 
 | ------------ | --------- | ----------- |
-| DISB-001 | /g2p/disburse |  Disbursement instructions from (e.g) social protection, Treasury systems | 
-| DISB-002 | /g2p/on-disburse | Disbursement status to social protection, Treasury systems | 
+| DISB-001 | /g2p/disburse |  Social protection platofrom initiating g2p disbursements | 
+| DISB-002 | /g2p/on-disburse | Disbursement initiating systems receive disbursement status info through callback end points| 
 | DISB-003 | /g2p/disburse/status | Request for disbursement status from (e.g) social protection, Treasury systems | 
 | DISB-004 | /g2p/disburse/on-status | Disbursement status to social protection, Treasury systems. | 
 | DISB-005 | /g2p/disburse/status | Disbursement status to social protection, Treasury systems | 
