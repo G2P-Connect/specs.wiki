@@ -5,7 +5,7 @@ Below core interfaces & codes help to easily identity functional areas for imple
 | Interface | Code | Version | Release Date | Description | 
 | --------- | -------------- | ------- | ------------ | ----------- |
 | [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | Payment disbursements |
-| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | Manage ID to financial address maps | 
+| [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | Manage ID to financial address mapper registry | 
 | [[Identity \| Identity]] | ID | 0.1.0 | Draft | APIs to access authentication & eKYC services | 
 | [[Scheme Management \| Scheme Management]] | SM | 0.1.0 | Draft | Manage scheme/program | 
 | [[Beneficiary Management \| Beneficiary Management]] | BM | 0.1.0 | Draft | Manage beneficiaries |
