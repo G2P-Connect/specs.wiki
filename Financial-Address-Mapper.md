@@ -13,11 +13,11 @@
 
 | Interface ID | End Point | Description | 
 | ------------ | --------- | ----------- |
-| DISB-001 | /g2p/mapper/link |  Linking id / fa to mapper registry | 
-| DISB-002 | /g2p/mapper/update | Updating fa or scheme details to mapper registry|
-| DISB-003 | /g2p/mapper/unlink | Unlinking id from mapper registry | 
-| DISB-003 | /g2p/mapper/resolve | Resolve payment address to store of value using either fa's or beneficiary_id | 
-| DISB-003 | /g2p/mapper/status | link status lookup using either payee_fa or transaction_id | 
+| FAMAP-001 | /g2p/mapper/link |  Linking id / fa to mapper registry | 
+| FAMAP-002 | /g2p/mapper/update | Updating fa or scheme details to mapper registry|
+| FAMAP-003 | /g2p/mapper/unlink | Unlinking id from mapper registry | 
+| FAMAP-004 | /g2p/mapper/resolve | Resolve payment address to store of value using either fa's or beneficiary_id | 
+| FAMAP-005 | /g2p/mapper/status | link status lookup using either payee_fa or transaction_id | 
 
 
 ![](https://github.com/G2P-Connect/specs/blob/draft/docs/images/draw.io/interface-mapper.drawio.png)
