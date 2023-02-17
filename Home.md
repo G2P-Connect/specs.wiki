@@ -1,10 +1,9 @@
-### G2P Connect Interfaces 
+### G2P Connect Core Interfaces 
 
-Below interface codes help to easily identity functional areas for implementation partners
+Below core interfaces & codes help to easily identity functional areas for implementation partners. 
 
 | Interface | Code | Version | Release Date | Description | 
 | --------- | -------------- | ------- | ------------ | ----------- |
-| [[Authorization \| Authorization]] | AuthZ | 0.1.0 |Draft | Authorization APIs to get required oauth2 compliant authz token to connect | 
 | [[Disbursement \| Disbursement]] | DISB | 0.1.0 | Draft | Payment disbursements |
 | [[Financial Address Mapper \| Financial Address Mapper]] | FAMAP | 0.1.0 | Draft | Manage ID to financial address maps | 
 | [[Identity \| Identity]] | ID | 0.1.0 | Draft | APIs to access authentication & eKYC services | 
@@ -12,8 +11,14 @@ Below interface codes help to easily identity functional areas for implementatio
 | [[Beneficiary Management \| Beneficiary Management]] | BM | 0.1.0 | Draft | Manage beneficiaries |
 | [[Digital Credentialing \| Digital Credentialing ]] | DC | 0.1.0 | Draft | Issue, manage digital verifiable credentials | 
 
-### Terminology
+### Other Interfaces  
 
+| Interface | Code | Version | Release Date | Description | 
+| --------- | -------------- | ------- | ------------ | ----------- |
+| [[Authorization \| Authorization]] | AuthZ | 0.1.0 |Draft | Authorization APIs to get required oauth2 compliant authz token to connect | 
+
+
+### Terminology
 | Term | Description |
 | ---- | ----------- |
 | sender | Initiator of request by any application/service/system/platform using G2P Connect compliant interfaces |
