@@ -11,6 +11,6 @@
 ### Interface List
 | Interface ID | End Point | Description | 
 | ------------ | --------- | ----------- |
-| AUTHZ-001 | /g2p/oauth2/client/token|  Provide access token to registered senders & receivers | 
+| AUTHZ-001 | /oauth2/client/token|  Provide access token to registered senders & receivers | 
 
 ### Signature Verification 
