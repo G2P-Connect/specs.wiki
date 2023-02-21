@@ -26,7 +26,7 @@ Below core interfaces & codes help to easily identity functional areas for imple
 | payer | a person or organization that gives money from a store of value account |
 | payee | a person or organization that receives money into a store of value account |
 | fa | Financial Address to uniquely identify person/organization to a store of value account |
-| Scheme or Program | Interchangeably used to define issuance mechanisms of a social assistance  | 
+| Scheme Mgmt or Program Mgmt | Interchangeably used to define issuance mechanisms of a social assistance  | 
 | Beneficiary | a person or organization that receives money as part of social assistance |
 
 
@@ -46,7 +46,8 @@ All communication using G2P Connect specifications have following structure
 
 | Field | Description | 
 | ----- | ----------- | 
-| header | common header to track messages between sender & receiver, traceability, encryption/digital signing | 
+| signature | element holding signature to prove non-repudiability of payload (header & message) between sender & receiver | 
+| header | common header to track messages between sender & receiver for traceability and to track any message delivery | 
 | message | message to hold transaction request/response entities | 
 
 ### Transport Protocol
