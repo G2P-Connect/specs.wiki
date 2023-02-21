@@ -61,7 +61,7 @@ All communication using G2P Connect specifications have following structure
 
 ### File based processing 
 1. For file based exchange it is recommended to use the JSON payloads. JSON format is hierarchal, self describing to help in integrations. 
-2. If a country has use cases to use other formats (e.g. CSV) then it is recommended to use the same JSON definitions by flattening each root entity as a file row. In this scenario, Signature element shall be assumed to be first row, JSON header in second row followed by message element.
+2. If a country has use cases to use other formats (e.g. CSV) then it is recommended to use the same JSON definitions by flattening each root entity as a file row. In this scenario, signature element shall be part of the first row, header elements in second row followed by one or more message array list in each row.
 3. File exchange may happen using HTTPS, sFTP or any other file exchange mechanisms.
 
 ### Event based processing 
