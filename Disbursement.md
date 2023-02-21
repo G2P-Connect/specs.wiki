@@ -9,8 +9,8 @@
 
 ### Interface List
 
-| Interface ID | End Point | Description | 
-| ------------ | --------- | ----------- |
+| Interface ID   | End Point | Description | 
+| -------------- | --------- | ----------- |
 | DISB-001 | /disburse |  Social protection platofrom initiating g2p disbursements | 
 | DISB-002 | /on-disburse | Disbursement initiating systems receive disbursement status info through callback end points| 
 | DISB-003 | /disburse/status | Request for disbursement status from (e.g) social protection, Treasury systems | 
