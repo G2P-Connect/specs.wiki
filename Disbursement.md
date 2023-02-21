@@ -15,7 +15,8 @@
 | DISB-002 | /g2p/on-disburse | Disbursement initiating systems receive disbursement status info through callback end points| 
 | DISB-003 | /g2p/disburse/status | Request for disbursement status from (e.g) social protection, Treasury systems | 
 | DISB-004 | /g2p/disburse/on-status | Disbursement status to social protection, Treasury systems. | 
-| DISB-005 | /g2p/disburse/status | Disbursement status to social protection, Treasury systems | 
+| DISB-005 | /g2p/disburse/status/{transaction_id}/{summary_only} | Disbursement status to social protection, Treasury systems | 
+| DISB-006 | /g2p/disburse/status/{reference_id} | Disbursement status to social protection, Treasury systems | 
 
 
 ![](https://github.com/G2P-Connect/specs/blob/draft/docs/images/draw.io/interface-disb.drawio.png)
