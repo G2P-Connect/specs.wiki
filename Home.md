@@ -47,22 +47,22 @@ All communication using G2P Connect specifications have following structure
 | Field | Description | 
 | ----- | ----------- | 
 | signature | element holding signature to prove non-repudiability of payload (header & message) between sender & receiver | 
-| header | common header to track messages between sender & receiver for traceability and to track any message delivery | 
+| header | common header to track messages between sender & receiver for traceability and to track message delivery at transport layer | 
 | message | message to hold transaction request/response entities | 
 
 ### Transport Protocol
-1. G2P Connect Integration Specification is designed to the transport layer agnostic viz. JSON entities over HTTPS, event based messaging or file transfers.
+1. G2P Connect Integration Specification is designed to be transport layer agnostic viz. JSON entities over HTTPS, event based messaging or file exchanges.
 2. header field helps in reliable exchange at transport layer between sender and receiver. 
 
 ### Communication Protocol
-1. Most of the interactions are asynchronous calls between sender/receiver platforms. Using header field, sender initiates with message_id and receiver acknowledges with status & transaction_id as immediate response.
+1. Most of the interactions are asynchronous calls between sender/receiver platforms. Sender initiates with message_id and receiver acknowledges with receipt of the message with ACK/NACK.
 2. Senders are required to implement callback end points for receiver to POST transaction status/detailed information.
-3. Additionally, receiver systems are required to implement status api's. Sender systems poll to GET transaction status/detailed information. 
+3. Additionally, receiver systems are required to implement GET status api's. Sender systems may poll to GET transaction status/detailed information. 
 
 ### File based processing 
 1. For file based exchange it is recommended to use the JSON payloads. JSON format is hierarchal, self describing to help in integrations. 
-2. If a country has use cases to use other formats (e.g. CSV) then it is recommended to use the same JSON definitions by flattening each root entity as a file row. In this scenario, JSON header should be assumed to be part of the first row in CSV file.
-3. File exchange may happen using HTTPS or sFTP or storage devices like memory sticks.
+2. If a country has use cases to use other formats (e.g. CSV) then it is recommended to use the same JSON definitions by flattening each root entity as a file row. In this scenario, Signature element shall be assumed to be first row, JSON header in second row followed by message element.
+3. File exchange may happen using HTTPS, sFTP or any other file exchange mechanisms.
 
 ### Event based processing 
 1. G2P Connect JSON based request/response entities shall work as events over messaging infrastructure.
