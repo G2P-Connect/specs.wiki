@@ -11,16 +11,16 @@
 
 | Interface ID | End Point | Description | 
 | ------------ | --------- | ----------- |
-| FAMAP-001 | /mapper/link | Linking id / fa to mapper registry | 
-| FAMAP-002 | /mapper/on-link | Linking status info through callback end point | 
-| FAMAP-003 | /mapper/update | Updating fa or scheme details to mapper registry|
-| FAMAP-004 | /mapper/on-update | Update response through callback end point |
-| FAMAP-005 | /mapper/unlink | Unlinking id from mapper registry | 
-| FAMAP-006 | /mapper/on-unlink | Unlinking response through callback end point | 
-| FAMAP-007 | /mapper/resolve | Resolve fa / beneficiary id to a store of value | 
-| FAMAP-008 | /mapper/on-resolve | Resolve response through callback end point | 
-| FAMAP-009 | /mapper/status | Status check using transaction_id or individual reference_id(s) | 
-| FAMAP-010 | /mapper/on-status | Status check response through callback end point | 
+| FAMAP-001 | POST /mapper/link | Linking id / fa to mapper registry | 
+| FAMAP-002 | POST /mapper/on-link | Linking status info through callback end point | 
+| FAMAP-003 | POST /mapper/update | Updating fa or scheme details to mapper registry|
+| FAMAP-004 | POST /mapper/on-update | Update response through callback end point |
+| FAMAP-005 | POST /mapper/unlink | Unlinking id from mapper registry | 
+| FAMAP-006 | POST /mapper/on-unlink | Unlinking response through callback end point | 
+| FAMAP-007 | POST /mapper/resolve | Resolve fa / beneficiary id to a store of value | 
+| FAMAP-008 | POST /mapper/on-resolve | Resolve response through callback end point | 
+| FAMAP-009 | POST /mapper/status | Status check using transaction_id or individual reference_id(s) | 
+| FAMAP-010 | POST /mapper/on-status | Status check response through callback end point | 
 
 
 ![](https://github.com/G2P-Connect/specs/blob/draft/docs/images/draw.io/interface-fa-mapper.drawio.png)
