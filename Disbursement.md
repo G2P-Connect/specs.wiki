@@ -15,7 +15,7 @@
 | DISB-002 | POST /on-disburse | Disbursement initiating systems receive disbursement status info through callback end points| 
 | DISB-003 | POST /disburse/status | Request for disbursement status from (e.g) social protection, Treasury systems | 
 | DISB-004 | POST /disburse/on-status | Disbursement status to social protection, Treasury systems. | 
-| DISB-005 | GET /disburse/status/{transaction_id}/ {summary_only} | Disbursement status to social protection, Treasury systems | 
+| DISB-005 | GET /disburse/status/{transaction_id} /{summary_only} | Disbursement status to social protection, Treasury systems | 
 | DISB-006 | GET /disburse/status/{reference_id} | Disbursement status to social protection, Treasury systems | 
 
 
