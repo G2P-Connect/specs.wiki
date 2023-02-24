@@ -19,4 +19,6 @@
 | DISB-006 | GET /disburse/status/{reference_id} | Disbursement status to social protection, Treasury systems | 
 
 
+***
+
 ![](https://github.com/G2P-Connect/specs/blob/draft/docs/images/draw.io/interface-disb.drawio.png)
