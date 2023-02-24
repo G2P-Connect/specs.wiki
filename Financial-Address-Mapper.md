@@ -23,4 +23,6 @@
 | FAMAP-010 | POST /mapper/on-status | Status check response through callback end point | 
 
 
+***
+
 ![](https://github.com/G2P-Connect/specs/blob/draft/docs/images/draw.io/interface-mapper.drawio.png)
