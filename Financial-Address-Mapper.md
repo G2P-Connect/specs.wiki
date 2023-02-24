@@ -13,13 +13,13 @@
 | ------------ | --------- | ----------- |
 | FAMAP-001 | POST /mapper/link | Linking id / fa to mapper registry | 
 | FAMAP-002 | POST /mapper/on-link | Linking status info through callback end point | 
-| FAMAP-003 | POST /mapper/update | Updating fa or scheme details to mapper registry|
+| FAMAP-003 | POST /mapper/update | Updating fa details to mapper registry|
 | FAMAP-004 | POST /mapper/on-update | Update response through callback end point |
-| FAMAP-005 | POST /mapper/unlink | Unlinking id from mapper registry | 
+| FAMAP-005 | POST /mapper/unlink | remove id/fa link from mapper registry | 
 | FAMAP-006 | POST /mapper/on-unlink | Unlinking response through callback end point | 
 | FAMAP-007 | POST /mapper/resolve | Resolve fa / beneficiary id to a store of value | 
 | FAMAP-008 | POST /mapper/on-resolve | Resolve response through callback end point | 
-| FAMAP-009 | POST /mapper/status | Status check using transaction_id or individual reference_id(s) | 
+| FAMAP-009 | POST /mapper/status | Status check using transaction_id or reference_id(s) | 
 | FAMAP-010 | POST /mapper/on-status | Status check response through callback end point | 
 
 
